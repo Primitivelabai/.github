@@ -14,12 +14,12 @@ We’re an independent research and engineering lab in Perth, Australia. We buil
 
 <h2>Open research</h2>
 
-<p><a href="https://github.com/Primitivelabai/Primitive-open"><img width="100%" alt="primitive open. Research worth checking." src="https://raw.githubusercontent.com/Primitivelabai/Primitive-open/main/assets/primitive-open-banner.jpg"></a></p>
+<p><a href="https://github.com/Primitivelabai/primitive-labs-open"><img width="100%" alt="primitive labs. Research worth checking." src="https://raw.githubusercontent.com/Primitivelabai/primitive-labs-open/main/assets/primitive-labs-open-banner.jpg"></a></p>
 
 <p><strong>How much of the search can we skip?</strong><br>
-Two searches found the same 22 known planets across 103 Kepler targets. Pooling the work cut total search time from 235.22 seconds to 28.03. <a href="https://github.com/Primitivelabai/Primitive-open/tree/main/research/ohia-sky/round-3">Check the Kepler results</a>.</p>
+Two searches found the same 22 known planets across 103 Kepler targets. Pooling the work cut total search time from 235.22 seconds to 28.03. <a href="https://github.com/Primitivelabai/primitive-labs-open/tree/main/research/ohia-sky/round-3">Check the Kepler results</a>.</p>
 
-<p><a href="https://github.com/Primitivelabai/Primitive-open/blob/main/research/gpu-campaign-2026-12-13/README.md">GPU timings</a> · <a href="https://github.com/Primitivelabai/Primitive-open/tree/main/research/ohio-weighted-quotients-2026-11-17">Symmetry and computation</a> · <a href="https://github.com/Primitivelabai/Primitive-open/tree/main/agentproof">Agent Proof</a></p>
+<p><a href="https://github.com/Primitivelabai/primitive-labs-open/blob/main/research/gpu-campaign-2026-12-13/README.md">GPU timings</a> · <a href="https://github.com/Primitivelabai/primitive-labs-open/tree/main/research/ohio-weighted-quotients-2026-11-17">Symmetry and computation</a> · <a href="https://github.com/Primitivelabai/Primitive-open/tree/main/agentproof">Agent Proof</a></p>
 
 <h2>Software from the lab</h2>
 
